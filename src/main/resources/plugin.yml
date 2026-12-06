@@ -4,7 +4,7 @@ main: top.archiem.jmp.JMP
 api-version: '26.1.2'
 prefix: JMP
 authors: [ DanngDev ]
-description: A plugin to change the join mssage on your server
+description: A plugin to change the join message on your server
 website: archiem.top
 permissions:
     jmp.premium.1:

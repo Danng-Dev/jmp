@@ -55,7 +55,7 @@ main:
 
   # ----------------------------------------------------
   # Show a title on the player's screen
-  # Only On First Join: Weather to only show the title if the player has not played before
+  # Only On First Join: Whether to only show the title if the player has not played before
   # Title: Large text at the centre of the screen
   # Subtitle: Smaller text below it
   # ----------------------------------------------------
