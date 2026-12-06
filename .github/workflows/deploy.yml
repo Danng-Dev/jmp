@@ -29,7 +29,9 @@ jobs:
           mvn checkstyle:checkstyle
           cat target/checkstyle-result.xml || true
 
+      # Keep release metadata disabled while the Modrinth upload step is disabled.
       - name: Generate metadata.json
+        if: ${{ false }}
         run: |
           VERSION=$(date +"%Y.%m.%d.%H%M")
           echo "Generated version: $VERSION"
